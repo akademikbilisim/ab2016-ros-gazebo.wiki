@@ -35,3 +35,17 @@ Kursta kullanılacak robot olan Turtlebot için bazı ekstra paketler gerekiyor.
 ```bash
 $ sudo apt-get install ros-indigo-turtlebot*
 ```
+
+## Test Etme
+
+Sistemin düzgünce kurulup kurulmadığını öğrenmek için, şu komutla simülasyonu çalıştırın:
+
+```bash
+$ roslaunch gazebo_plugins multi_robot_scenario.launch
+```
+
+Eğer bir hata olmazsa, hem Gazebo hem de RViz açılacak ve ikisinde de iki tane Pioneer 3DX robotu gözükecektir. Örnek ekran görüntüleri:
+
+![gazebo_ss](http://i.imgur.com/YStm9cP.png)
+
+![rviz_ss](http://i.imgur.com/iqxohsL.png)
